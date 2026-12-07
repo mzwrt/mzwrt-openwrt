@@ -1,8 +1,12 @@
 # MzWrt · CMCC RAX3000M
 
-基于 OpenWrt 24.10.7 · MediaTek Filogic (MT7981)
+基于 OpenWrt 24.10.8 · MediaTek Filogic (MT7981)
 
 ---
+## 本次优化（2026-12-08）
+由OpenWrt 24.10.7 升级为 最新稳定版 OpenWrt 24.10.8
+
+
 
 ## 本次优化（2026-11）
 
